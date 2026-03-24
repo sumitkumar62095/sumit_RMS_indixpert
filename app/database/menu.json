@@ -1,0 +1,60 @@
+[
+{"item_id":"101","item_name":"Paneer Tikka","category":"veg","half_price":120,"full_price":220},
+{"item_id":"102","item_name":"Veg Manchurian","category":"veg","half_price":100,"full_price":180},
+{"item_id":"103","item_name":"Hara Bhara Kebab","category":"veg","half_price":90,"full_price":170},
+{"item_id":"104","item_name":"Crispy Chilli Potato","category":"veg","half_price":80,"full_price":150},
+{"item_id":"105","item_name":"Mushroom Chilli","category":"veg","half_price":110,"full_price":200},
+
+{"item_id":"106","item_name":"Paneer Butter Masala","category":"veg","half_price":150,"full_price":260},
+{"item_id":"107","item_name":"Shahi Paneer","category":"veg","half_price":160,"full_price":280},
+{"item_id":"108","item_name":"Kadai Paneer","category":"veg","half_price":140,"full_price":250},
+{"item_id":"109","item_name":"Mix Veg","category":"veg","half_price":120,"full_price":220},
+{"item_id":"110","item_name":"Dal Tadka","category":"veg","half_price":100,"full_price":180},
+
+{"item_id":"111","item_name":"Dal Fry","category":"veg","half_price":90,"full_price":170},
+{"item_id":"112","item_name":"Jeera Rice","category":"veg","half_price":110,"full_price":200},
+{"item_id":"113","item_name":"Veg Biryani","category":"veg","half_price":130,"full_price":240},
+{"item_id":"114","item_name":"Paneer Biryani","category":"veg","half_price":150,"full_price":270},
+{"item_id":"115","item_name":"Veg Pulao","category":"veg","half_price":120,"full_price":220},
+
+{"item_id":"116","item_name":"Butter Roti","category":"veg","half_price":10,"full_price":20},
+{"item_id":"117","item_name":"Plain Roti","category":"veg","half_price":8,"full_price":15},
+{"item_id":"118","item_name":"Butter Naan","category":"veg","half_price":20,"full_price":35},
+{"item_id":"119","item_name":"Garlic Naan","category":"veg","half_price":25,"full_price":40},
+{"item_id":"120","item_name":"Tandoori Roti","category":"veg","half_price":12,"full_price":25},
+
+{"item_id":"121","item_name":"Chicken Tikka","category":"non-veg","half_price":160,"full_price":280},
+{"item_id":"122","item_name":"Chicken Lollipop","category":"non-veg","half_price":130,"full_price":240},
+{"item_id":"123","item_name":"Fish Fry","category":"non-veg","half_price":160,"full_price":300},
+{"item_id":"124","item_name":"Mutton Seekh Kebab","category":"non-veg","half_price":180,"full_price":340},
+{"item_id":"125","item_name":"Egg Pakora","category":"non-veg","half_price":70,"full_price":120},
+
+{"item_id":"126","item_name":"Butter Chicken","category":"non-veg","half_price":170,"full_price":300},
+{"item_id":"127","item_name":"Chicken ","category":"non-veg","half_price":150,"full_price":270},
+{"item_id":"128","item_name":"Mutton ","category":"non-veg","half_price":180,"full_price":320},
+{"item_id":"129","item_name":"Fish ","category":"non-veg","half_price":160,"full_price":290},
+{"item_id":"130","item_name":"Egg ","category":"non-veg","half_price":120,"full_price":220},
+
+{"item_id":"131","item_name":"Chicken Biryani","category":"non-veg","half_price":150,"full_price":280},
+{"item_id":"132","item_name":"Mutton Biryani","category":"non-veg","half_price":180,"full_price":320},
+{"item_id":"133","item_name":"Egg Biryani","category":"non-veg","half_price":130,"full_price":240},
+{"item_id":"134","item_name":"Chicken Fried Rice","category":"non-veg","half_price":140,"full_price":260},
+{"item_id":"135","item_name":"Egg Fried Rice","category":"non-veg","half_price":120,"full_price":220},
+
+{"item_id":"136","item_name":"Cold Coffee","category":"beverage","half_price":70,"full_price":120},
+{"item_id":"137","item_name":"Hot Coffee","category":"beverage","half_price":50,"full_price":90},
+{"item_id":"138","item_name":"Tea","category":"beverage","half_price":20,"full_price":40},
+{"item_id":"139","item_name":"Green Tea","category":"beverage","half_price":30,"full_price":60},
+{"item_id":"140","item_name":"Lassi","category":"beverage","half_price":50,"full_price":90},
+
+{"item_id":"141","item_name":"Mango Shake","category":"beverage","half_price":60,"full_price":110},
+{"item_id":"142","item_name":"Chocolate Shake","category":"beverage","half_price":70,"full_price":120},
+{"item_id":"143","item_name":"Oreo Shake","category":"beverage","half_price":80,"full_price":140},
+{"item_id":"144","item_name":"Soft Drink","category":"beverage","half_price":30,"full_price":60},
+{"item_id":"145","item_name":"Mineral Water","category":"beverage","half_price":20,"full_price":40},
+
+{"item_id":"146","item_name":"Ice Cream","category":"dessert","half_price":50,"full_price":90},
+{"item_id":"147","item_name":"Gulab Jamun","category":"dessert","half_price":40,"full_price":80},
+{"item_id":"148","item_name":"Rasgulla","category":"dessert","half_price":40,"full_price":80},
+{"item_id":"150","item_name":"Cake Slice","category":"dessert","half_price":60,"full_price":110}
+]

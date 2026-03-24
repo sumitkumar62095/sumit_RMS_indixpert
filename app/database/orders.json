@@ -1,0 +1,26 @@
+[
+    {
+        "id": "0e3447f3-43c3-4af3-8682-02e374d67adb",
+        "item": "Paneer Tikka ",
+        "qty": 1,
+        "price": 120
+    },
+    {
+        "id": "e4bb2ff1-07f8-496e-b728-7538cd8ebc4e",
+        "item": "Paneer Tikka",
+        "qty": 1,
+        "price": 120
+    },
+    {
+        "id": "e807db64-2ce6-4699-8e89-4021c5c87044",
+        "item": "Egg     ",
+        "qty": 1,
+        "price": 120
+    },
+    {
+        "id": "9cf469a9-f89d-401e-af25-71bbb2ebca40",
+        "item": "1",
+        "qty": 2,
+        "price": 100
+    }
+]
