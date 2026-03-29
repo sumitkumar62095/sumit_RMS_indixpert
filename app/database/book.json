@@ -1,0 +1,26 @@
+[
+    {
+        "booking_id": "fab43aa2",
+        "name": "rohan kumar",
+        "mobile": "1234567898",
+        "address": "patna",
+        "seats": 2,
+        "date": "28-3-2027"
+    },
+    {
+        "booking_id": "bc0e6f94",
+        "name": "rohit kumar",
+        "mobile": "9162124868",
+        "address": "bihar",
+        "seats": 3,
+        "date": "29-3-2026"
+    },
+    {
+        "booking_id": "bf4343d9",
+        "name": "ravi kumar",
+        "mobile": "6457654345",
+        "address": "patna",
+        "seats": 4,
+        "date": "30-3-2026"
+    }
+]

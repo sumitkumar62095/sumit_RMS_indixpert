@@ -1,9 +1,9 @@
 [
     {
-        "id": "fcfb5307-d3bf-4233-8e97-e80ce4b43ece",
+        "id": "6d772d17-2319-4888-9234-e2b2b260296e",
         "name": "Sumit Kumar",
         "email": "sumit@gmail.com",
         "password": "sumit12345",
-        "role": "staff"
+        "role": "admin"
     }
 ]

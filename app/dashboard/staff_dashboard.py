@@ -4,20 +4,23 @@
 from app.order.order_manage import OrderManage
 from app.menu.menu import Menu
 from app.billing.bill import Billing   
+from app.booking.book import Booking   
 from app.logs.logger import log_error
+
 
 class StaffDashboard:
 
-    """ye staffdashboard ke name se class hai"""
+    """ye staff dashboard ke name se class hai"""
 
     def __init__(self):
         self.order = OrderManage()
         self.menu_manage = Menu()
-        self.bill = Billing()   
+        self.bill = Billing()
+        self.booking = Booking()   
 
     def menu(self):
 
-        """ye menu ke name se function hai"""
+        """Staff dashboard ka main menu"""
 
         while True:
 
@@ -30,10 +33,14 @@ class StaffDashboard:
                 print("\n--- MENU ---")
                 print("3 Show Menu")
 
-                print("\n--- BILLING ---")
-                print("4 Generate Bill")   
+                print("\n--- BOOKING ---")
+                print("4 Add Booking")     
+                print("5 View Booking")    
 
-                print("5 Back")
+                print("\n--- BILLING ---")
+                print("6 Generate Bill")   
+
+                print("7 Back")
 
                 choice = input("Enter choice: ")
 
@@ -51,10 +58,16 @@ class StaffDashboard:
                 elif choice == 3:
                     self.menu_manage.show()
 
-                elif choice == 4:   
-                    self.bill.generate_bill()
+                elif choice == 4:
+                    self.booking.add_booking()   
 
                 elif choice == 5:
+                    self.booking.view_booking()  
+
+                elif choice == 6:
+                    self.bill.generate_bill()
+
+                elif choice == 7:
                     break
 
                 else:
@@ -62,9 +75,6 @@ class StaffDashboard:
 
             except Exception as e:
                 log_error(e)
-
-
-
 
 
 

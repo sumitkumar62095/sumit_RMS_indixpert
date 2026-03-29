@@ -1,26 +1,29 @@
 [
     {
-        "id": "0e3447f3-43c3-4af3-8682-02e374d67adb",
-        "item": "Paneer Tikka ",
+        "id": "d7e4c23f",
+        "item": "Cake Slice",
         "qty": 1,
-        "price": 120
+        "price": 60,
+        "total": 60,
+        "payment_method": "cash",
+        "date": "28-03-2026"
     },
     {
-        "id": "e4bb2ff1-07f8-496e-b728-7538cd8ebc4e",
-        "item": "Paneer Tikka",
-        "qty": 1,
-        "price": 120
-    },
-    {
-        "id": "e807db64-2ce6-4699-8e89-4021c5c87044",
-        "item": "Egg     ",
-        "qty": 1,
-        "price": 120
-    },
-    {
-        "id": "9cf469a9-f89d-401e-af25-71bbb2ebca40",
-        "item": "1",
+        "id": "730a7474",
+        "item": "Oreo Shake",
         "qty": 2,
-        "price": 100
+        "price": 160,
+        "total": 320,
+        "payment_method": "upi",
+        "date": "28-03-2026"
+    },
+    {
+        "id": "c27f3592",
+        "item": "Egg",
+        "qty": 2,
+        "price": 120,
+        "total": 240,
+        "payment_method": "cash",
+        "date": "29-03-2026"
     }
 ]
