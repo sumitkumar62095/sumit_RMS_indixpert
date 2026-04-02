@@ -1,29 +1,11 @@
 [
     {
-        "id": "d7e4c23f",
-        "item": "Cake Slice",
+        "id": "504a8035",
+        "item": "greentea",
         "qty": 1,
-        "price": 60,
-        "total": 60,
+        "price": 30,
+        "total": 30,
         "payment_method": "cash",
-        "date": "28-03-2026"
-    },
-    {
-        "id": "730a7474",
-        "item": "Oreo Shake",
-        "qty": 2,
-        "price": 160,
-        "total": 320,
-        "payment_method": "upi",
-        "date": "28-03-2026"
-    },
-    {
-        "id": "c27f3592",
-        "item": "Egg",
-        "qty": 2,
-        "price": 120,
-        "total": 240,
-        "payment_method": "cash",
-        "date": "29-03-2026"
+        "date": "02-04-2026"
     }
 ]

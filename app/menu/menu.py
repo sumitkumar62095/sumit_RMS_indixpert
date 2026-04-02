@@ -6,11 +6,9 @@ FILE = "app/database/menu.json"
 
 class Menu:
 
-    """ye menu ke name se class hai """
-
+   
     def load(self):
 
-        """ye load ke name se function hai"""
         try:
             with open(FILE, "r") as f:
                 return json.load(f)
@@ -19,14 +17,14 @@ class Menu:
 
     def save(self, data):
 
-        """ye save ke name se function hai """
+        
         with open(FILE, "w") as f:
             json.dump(data, f, indent=4)
 
     
     def show(self):
 
-        """ye show ke name se function hai"""
+        
         data = self.load()
 
         if not data:
@@ -61,7 +59,7 @@ class Menu:
     
     def add(self):
 
-        """ye add ke name se function hai"""
+        
         data = self.load()
 
         item = {
@@ -79,7 +77,7 @@ class Menu:
     
     def update(self):
 
-        """ye update ke name se function hai"""
+        
         data = self.load()
 
         item_id = input("Enter Item ID: ")
@@ -98,7 +96,6 @@ class Menu:
 
     def delete(self):
 
-        """ye delete ke name se function hai"""
         
         data = self.load()
 

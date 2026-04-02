@@ -5,15 +5,14 @@ import datetime
 
 class Billing:
 
-    """ye billing ke name se class hai """
-
+    
     def __init__(self):
         self.db = Data()
         self.file = "app/database/orders.json"
 
     def generate_bill(self):
 
-        """ye generate bill ke name se function hai"""
+        
 
         try:
             orders = self.db.read(self.file)
@@ -23,7 +22,7 @@ class Billing:
                 return
 
             print("\n" + "="*50)
-            print("        🍔🍕 ROYAL FLAVOR RESTAURANT 🍕🍔")
+            print("        ___🍔🍕 ROYAL FLAVOR RESTAURANT 🍕🍔__")
             print("="*50)
 
             print("\n BILL REPORT\n")

@@ -30,19 +30,17 @@ def input_password(prompt="Enter Password: "):
 
 class Login:
 
-    """ye login ke name se class hai"""
-
+    
     def __init__(self):
         self.db = Data()
         self.file = "app/database/users.json"
 
     def login(self):
 
-        """ye login ke name se function hai"""
-
+       
         try:
 
-            print("\n=====********* LOGIN **********=====")
+            print("\n=====____***** LOGIN ____******=====")
 
             email = input("Please Enter Your Email : ")
             if "@" not in email:
@@ -55,6 +53,7 @@ class Login:
                 print("Password alphanumeric")
                 return
 
+        
             users = self.db.read(self.file)
 
             for u in users:
@@ -68,6 +67,100 @@ class Login:
         except Exception as e:
             log_error(e)
             return None
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -6,11 +6,10 @@ from app.logs.logger import log_error
 
 class Data:
 
-    """ye data ke name se class hai"""
-
+    
     def read(self, file):
 
-        """ye read ke name se function hai"""
+        
 
         try:
 
@@ -31,7 +30,7 @@ class Data:
 
     def write(self, file, data):
 
-        """ye write ke name se function hai"""
+       
 
         try:
 

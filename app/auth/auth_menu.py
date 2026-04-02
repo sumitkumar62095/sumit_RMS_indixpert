@@ -7,7 +7,6 @@ from app.logs.logger import log_error
 
 class AuthMenu:
 
-    """ye authmenu ke name se class hai"""
 
     def __init__(self):
 
@@ -16,13 +15,12 @@ class AuthMenu:
 
     def menu(self):
 
-        """ye menu ke name se  function hai"""
 
         while True:
 
             try:
 
-                print("\n=====********** AUTH MENU ************=====")
+                print("\n=====_____****** AUTH MENU _____*******=====")
 
                 print("1 Signup")
                 print("2 Login")

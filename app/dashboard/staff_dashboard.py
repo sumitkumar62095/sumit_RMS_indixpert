@@ -10,7 +10,7 @@ from app.logs.logger import log_error
 
 class StaffDashboard:
 
-    """ye staff dashboard ke name se class hai"""
+    
 
     def __init__(self):
         self.order = OrderManage()
@@ -20,24 +20,24 @@ class StaffDashboard:
 
     def menu(self):
 
-        """Staff dashboard ka main menu"""
+       
 
         while True:
 
             try:
-                print("\n===== STAFF DASHBOARD =====")
+                print("\n=====____ STAFF DASHBOARD ____=====")
 
                 print("1 Add Order")
                 print("2 View Orders")
 
-                print("\n--- MENU ---")
+                print("\n---___ MENU ___---")
                 print("3 Show Menu")
 
-                print("\n--- BOOKING ---")
+                print("\n---___ BOOKING ___---")
                 print("4 Add Booking")     
                 print("5 View Booking")    
 
-                print("\n--- BILLING ---")
+                print("\n---___ BILLING ___---")
                 print("6 Generate Bill")   
 
                 print("7 Back")

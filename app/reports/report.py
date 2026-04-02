@@ -5,7 +5,7 @@ from app.logs.logger import log_error
 
 class Report:
 
-    """ye report ke name se class hai"""
+    
 
     def __init__(self):
         self.db = Data()
@@ -14,13 +14,12 @@ class Report:
 
     def generate_report(self):
 
-        """ye generate report ke name se function hai"""
-
+       
         try:
             orders = self.db.read(self.order_file)
             bookings = self.db.read(self.booking_file)
 
-            print("\n===== REPORT =====")
+            print("\n=====____ REPORT ____=====")
 
             total_orders = len(orders)
             total_amount = 0
@@ -28,7 +27,7 @@ class Report:
             upi = 0
 
             
-            print("\n--- ORDER DETAILS ---")
+            print("\n---___ ORDER DETAILS ___---")
 
             for o in orders:
 
@@ -53,13 +52,13 @@ class Report:
                     upi += total
 
            
-            print("\n--- SUMMARY ---")
+            print("\n---___ SUMMARY ___---")
             print("Total Orders:", total_orders)
             print("Total Income:", total_amount)
             print("Cash:", cash)
             print("UPI:", upi)
 
-            print("\n--- BOOKING DETAILS ---")
+            print("\n---____ BOOKING DETAILS ___---")
 
             for b in bookings:
 
@@ -72,7 +71,7 @@ class Report:
                 )
 
             
-            print("\n--- BOOKING SUMMARY ---")
+            print("\n---___ BOOKING SUMMARY ___---")
             print("Total Bookings:", len(bookings))
 
             print("\n=========================")

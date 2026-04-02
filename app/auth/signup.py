@@ -33,26 +33,25 @@ def input_password(prompt="Enter Password: "):
 
 class Signup:
 
-    """ye signup ke name se class hai"""
-
+    
     def __init__(self):
         self.db = Data()
         self.file = "app/database/users.json"
 
     def signup(self):
-
-        """ye signup ke name se function hai"""
-
+        
+       
         try:
 
-            print("\n=====********** SIGNUP *********=====")
+            print("\n=====____****** SIGNUP ____*****=====")
 
             name = input("Please Enter Your Name: ").title()
 
             if not name.replace(" ", "").isalpha():
                 print("Only letters allowed")
-                return
 
+                return
+                
             email = input("Please Enter your Email: ")
 
             if "@" not in email:
@@ -88,6 +87,243 @@ class Signup:
 
         except Exception as e:
             log_error(e)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

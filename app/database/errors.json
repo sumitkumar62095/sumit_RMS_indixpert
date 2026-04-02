@@ -1,6 +1,30 @@
 [
     {
-        "time": "2026-03-20 12:05:13.256302",
-        "error": "'item_name'"
+        "time": "2026-04-02 19:34:57.835993",
+        "error": "'int' object has no attribute 'isdigit'"
+    },
+    {
+        "time": "2026-04-02 19:41:29.891133",
+        "error": "'int' object has no attribute 'isdigit'"
+    },
+    {
+        "time": "2026-04-02 19:51:18.659856",
+        "error": "unconverted data remains: 7"
+    },
+    {
+        "time": "2026-04-02 21:41:30.638615",
+        "error": "unconverted data remains: 7"
+    },
+    {
+        "time": "2026-04-02 21:44:29.218090",
+        "error": "unconverted data remains: 7"
+    },
+    {
+        "time": "2026-04-02 22:12:19.378350",
+        "error": "unconverted data remains: 7"
+    },
+    {
+        "time": "2026-04-02 22:14:16.864926",
+        "error": "unconverted data remains: 7"
     }
 ]

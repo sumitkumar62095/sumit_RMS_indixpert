@@ -8,8 +8,6 @@ file_path = "app/database/errors.json"
 def log_error(error):
 
 
-    """ye log_error ke name se function hai"""
-
     data = {
         "time": str(datetime.datetime.now()),
         "error": str(error)

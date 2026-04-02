@@ -2,14 +2,11 @@
 
 from app.auth.auth_menu import AuthMenu
 
-print("\n🍔🍕.......======******* RESTAURANT*🍕🍕 MANAGEMENT* 🍕🍕SYSTEM* *******======......🍔🍕")
+print("\n🍔🍕____.......=====***** RESTAURANT*  MANAGEMENT*  SYSTEM* *****=====......____🍔🍕")
 
 auth = AuthMenu()
 
 auth.menu()
-
-
-
 
 
 
